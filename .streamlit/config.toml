@@ -1,0 +1,14 @@
+# Tema prototipe (terang, nuansa medis/riset). Semua aset lokal: aplikasi jalan offline.
+[theme]
+base = "light"
+primaryColor = "#0F766E"            # teal-700, kontras 5,5:1 pada putih (WCAG AA)
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#EAEFF4"
+textColor = "#1F2933"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

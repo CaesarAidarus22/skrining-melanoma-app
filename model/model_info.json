@@ -1,0 +1,28 @@
+{
+  "source_run": "outputs/runs/F_noTTA_resnet50_s42",
+  "threshold": 0.5335188508033752,
+  "threshold_source": "metrics.json val_tta.selected.threshold (F1 tertinggi dengan sensitivity >= 0,85 di validasi, TTA)",
+  "MODEL": "resnet50",
+  "RESIZE": "crop",
+  "TTA": true,
+  "IMG_SIZE": 224,
+  "CROP_RESIZE": 256,
+  "val_pr_auc_tta": 0.6816975776309613,
+  "training_env": {
+    "environment": "kaggle",
+    "python": "3.13.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "gpu": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  },
+  "MIN_SENSITIVITY": 0.85,
+  "val_tta_selected": {
+    "sensitivity": 0.8546511627906976,
+    "specificity": 0.7981995498874719,
+    "precision": 0.35336538461538464,
+    "f1": 0.5
+  }
+}

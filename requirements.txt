@@ -1,0 +1,8 @@
+# Versi dikunci = lingkungan lokal yang lolos verifikasi PU-04 (selisih prob <= 1e-4 terhadap notebook evaluasi).
+# Linux x86_64 (Streamlit Community Cloud): tensorflow-cpu, lebih ringan. Platform lain (mis. macOS arm64): tensorflow.
+tensorflow-cpu==2.22.0; sys_platform == "linux" and platform_machine == "x86_64"
+tensorflow==2.22.0; sys_platform != "linux" or platform_machine != "x86_64"
+keras==3.16.0
+streamlit==1.68.0
+numpy==2.5.5
+pillow==13.0.0
